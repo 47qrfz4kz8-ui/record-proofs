@@ -1,6 +1,8 @@
 # Record fingerprints
 
-A daily fingerprint of an investment research app's record. For each market close, `proofs/<close>.txt` holds one line:
+Migna's nightly proof files -- see https://migna.app/trust
+
+A daily fingerprint of Migna's record. For each market close, `proofs/<close>.txt` holds one line:
 
     <close>  sha256 <hash>
 
