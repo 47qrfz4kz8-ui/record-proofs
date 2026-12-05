@@ -1,6 +1,6 @@
 # Record fingerprints
 
-Migna's nightly proof files -- see https://migna.app/trust
+Migna's nightly proof files -- see https://migna.uk/trust
 
 A daily fingerprint of Migna's record. For each market close, `proofs/<close>.txt` holds one line:
 
@@ -18,5 +18,5 @@ See `NOTICE.md` for what this repository carried before 29 November 2026.
 ## The companies file
 
 `companies/<close>.txt` holds `companies <close> sha256 <hash>`, where `<hash>` is the SHA-256 of
-https://migna.app/record/companies.json as served for that close: the companies in the model portfolio, by name and date only. Its
+https://migna.uk/record/companies.json as served for that close: the companies in the model portfolio, by name and date only. Its
 `.ots` receipt proves the list existed by then.
