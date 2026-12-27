@@ -15,6 +15,10 @@ SHA-256 equals the hash in its line, and that the line was stamped on its day: `
 
 See `NOTICE.md` for what this repository carried before 29 November 2026.
 
+## Days with no file
+
+Two days have no record file: the closes of 10 December 2026 and 17 December 2026. On each, a fault in our own nightly run meant the file was not written. We have not made one since, because a file made later proves nothing about that day. Four companies began counting on 17 December and were withdrawn on 20 December as our error, so there is no file for their first day.
+
 ## The companies file
 
 `companies/<close>.txt` holds `companies <close> sha256 <hash>`, where `<hash>` is the SHA-256 of
